@@ -1,0 +1,60 @@
+/*
+ * Developer : Sai
+ * Project   : Source To HTML Converter
+ * Theme     : Vim-inspired syntax highlighting
+ */
+
+body {
+    background-color: #1c1c1c;
+    color: #d0d0d0;
+    font-family: "Consolas", "Courier New", monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+pre {
+    background-color: #1c1c1c;
+    color: #d0d0d0;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 16px;
+    white-space: pre;
+    tab-size: 4;
+    overflow-x: auto;
+}
+
+.keyword {
+    color: #af5f00;
+    font-weight: bold;
+}
+
+.identifier {
+    color: #87ceeb;
+}
+
+.comment {
+    color: #5f87af;
+    font-style: italic;
+}
+
+.string {
+    color: #87af5f;
+}
+
+.directive {
+    color: #af87d7;
+}
+
+.header {
+    color: #af87d7;
+}
+
+.number {
+    color: #d7875f;
+}
+
+.operator {
+    color: #d0d0d0;
+    font-weight: bold;
+}

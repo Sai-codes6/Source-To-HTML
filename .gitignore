@@ -1,0 +1,16 @@
+build/
+bin/
+obj/
+*.o
+*.exe
+*.out
+src2html
+.vscode/
+.idea/
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.html
+!README.md
